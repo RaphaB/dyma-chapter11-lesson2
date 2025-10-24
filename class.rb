@@ -1,5 +1,5 @@
 class Toto
-  def initialize
-    puts "Toto est en cours de creation"
+  def initialize(name)
+    puts "#{name} est en cours de creation"
   end
 end
